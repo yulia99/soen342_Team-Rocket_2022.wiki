@@ -1,3 +1,5 @@
+# Sprint 1
+
 ## Meeting #1, September 21st, 2022
 Location: Concordia
 
@@ -68,3 +70,68 @@ Location: Discord
 
 **Actions for next meeting:**
 * Finish the report
+
+# Sprint 2
+
+## Meeting #1, October 17th, 2022
+Location: Discord 
+
+**Attendance:** Emanuelle, Alexandra, Yulia, Saad, Dzmitry, Chris, Aleksandr, Tahmid, Olivier
+
+**Discussion:**
+
+* Task distributing for sprint 2
+* Any questions regarding sprint 2
+
+**Conclusions:**
+* Everyone to read oner their part and prepare questions for the TA
+
+**Actions for next meeting:**
+* Read over your part in the vision document
+* Prepare questions
+
+## Meeting #2, October 22th, 2022
+Location: Discord 
+
+**Attendance:** Emanuelle, Alexandra, Yulia, Saad, Dzmitry, Chris, Aleksandr, Tahmid, Olivier
+
+**Discussion:**
+
+* Date and team to meet with TA to ask questions regarding the project
+
+**Conclusions:**
+* Everyone to confirm their presence and vote for the time
+
+**Actions for next meeting:**
+* Continue working on vision document
+
+## Meeting #3, October 24th, 2022
+Location: Zoom
+
+**Attendance:** Emanuelle, Alexandra, Yulia, Saad, Dzmitry, Chris, Olivier
+
+**Discussion:**
+
+* Questions for TA regarding sprint 2 
+
+**Conclusions:**
+* TA to get back to ask regarding some questions
+
+**Actions for next meeting:**
+* Everyone to continue working on the vision document
+
+## Meeting #4, October 27th, 2022
+Location: Discord
+
+**Attendance:** Emanuelle, Alexandra, Yulia, Saad, Dzmitry, Chris, Olivier, Aledsandr, Tahmid
+
+**Discussion:**
+
+* Comments regarding vision document
+* Deciding on new deadline
+
+**Conclusions:**
+* Everyone to finish their parts by Saturday, we will submit on Saturday
+
+**Actions for next meeting:**
+* Everyone to finish working on the vision document
