@@ -171,7 +171,7 @@ Location: Zoom with TA
 * Everyone will continue to work on final document
 
 ## Meeting #3, November 28th, 2022
-Location: Zoom with TA
+Location: Discord
 
 **Attendance:** Emanuelle, Alexandra, Yulia, Saad, Dzmitry, Chris, Aleksandr, Tahmid, Olivier
 
