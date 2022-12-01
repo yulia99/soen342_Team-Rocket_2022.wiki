@@ -135,3 +135,55 @@ Location: Discord
 
 **Actions for next meeting:**
 * Everyone to finish working on the vision document
+
+# Sprint 3
+
+## Meeting #1, November 22nd, 2022
+Location: Discord 
+
+**Attendance:** Emanuelle, Alexandra, Yulia, Saad, Dzmitry, Chris, Aleksandr, Tahmid, Olivier
+
+**Discussion:**
+
+* Task distributing for sprint 3
+* Any questions regarding sprint 3
+
+**Conclusions:**
+* Everyone to read oner their part and prepare questions for the TA
+
+**Actions for next meeting:**
+* Read over your part in the final phase
+* Prepare questions
+
+## Meeting #2, November 23rd, 2022
+Location: Zoom with TA
+
+**Attendance:** Emanuelle, Alexandra, Yulia, Saad, Dzmitry, Chris, Aleksandr, Tahmid, Olivier
+
+**Discussion:**
+
+* Clarification about Sprint 3 deliverables
+
+**Conclusions:**
+* Everyone to proceed with their parts
+
+**Actions for next meeting:**
+* Everyone will continue to work on final document
+
+## Meeting #3, November 28th, 2022
+Location: Zoom with TA
+
+**Attendance:** Emanuelle, Alexandra, Yulia, Saad, Dzmitry, Chris, Aleksandr, Tahmid, Olivier
+
+**Discussion:**
+
+* Follow up on team progress
+* Answer some questions from different team members
+
+**Conclusions:**
+* Everyone to proceed with their parts
+* Yulia and Emanuelle to finalize the presentation
+* Emanuelle, Saad, Chris and Aleksandr to make a UI video for the presentation
+
+**Actions for next meeting:**
+* Everyone will finalize the report by Thursday the 1st
